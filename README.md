@@ -102,4 +102,4 @@ Other public repositories on this account are mostly forks of other people's pro
 
 [chris@kameir.com](mailto:chris@kameir.com) · [kameir.com](https://kameir.com) · Newport Beach, California
 
-*Last reviewed November 27, 2026. Every claim above links to its source. Self-reported items are labeled as such. Corrections: chris@kameir.com. [How this page was sourced](docs/sources-and-method.md).*
+*Last reviewed November 27, 2026. Every claim above links to its source. 
