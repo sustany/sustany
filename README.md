@@ -2,7 +2,7 @@
 
 **Internet architecture, digital identity, monetary protocols and reliable AI.**
 
-Christian Kameir writes about and works on how networks exchange value, identity and data without unnecessary intermediaries. He is the editor of the [Open Legal Intake Protocol (OLIP)](https://olip.ai/governance/), an open protocol for AI-guided legal intake. He sits on the [OpenTravel Alliance Technical Advisory Board](https://opentravel.org/meet-the-team/) and co-chaired the Decentralized Identity Foundation's [Banking and Finance Special Interest Group](https://www.weboftrust.org/person/christian_kameir-3901) (2022–2023). Since 2018 he has published more than 60 essays on [Forbes](https://councils.forbes.com/profile/Christian-Kameir-Managing-Partner-Sustany-Capital/f7f64364-ffe2-4c7a-88d7-59bd01ade5d8), [HackerNoon](https://hackernoon.com/u/kameir) and LinkedIn about decentralized identity, money over the internet, digital property and decentralized organizations. His venture investing at Sustany Capital is the practical side of the same questions.
+Christian Kameir writes about and works on how networks exchange value, human agency, identity and data ownership an control. He is the lead editor of the [Open Legal Intake Protocol (OLIP)](https://olip.ai/governance/), an open protocol which extends the Model Context Protocol (MCP) for AI-guided legal intake. He sits on the [OpenTravel Alliance Technical Advisory Board](https://opentravel.org/meet-the-team/) and co-chaired the Decentralized Identity Foundation's [Banking and Finance Special Interest Group](https://www.weboftrust.org/person/christian_kameir-3901) (2022–2023). Since 2018 he has published more than 100 essays on [Forbes](https://councils.forbes.com/profile/Christian-Kameir-Managing-Partner-Sustany-Capital/f7f64364-ffe2-4c7a-88d7-59bd01ade5d8), [HackerNoon](https://hackernoon.com/u/kameir) LinkedIn, and other publications about human agency, decentralized identity, money over IP, digital property and decentralized organizations. His first computer was an Atari 520 ST.
 
 **Archive:** [Publications](docs/publications.md) · [Talks and interviews](docs/talks-and-interviews.md) · [Sources and method](docs/sources-and-method.md)
 
@@ -17,7 +17,7 @@ Christian Kameir writes about and works on how networks exchange value, identity
 3. **Digital property.** When is a digital asset property, and what rights should follow from that?
 4. **Fewer intermediaries.** How far can decentralized organizations and software replace gatekeepers?
 5. **Routing scarce resources.** Can compute, bandwidth and storage be routed the way telephone calls once were, to the lowest-cost path?
-6. **Reliable AI.** How can AI output be checked before it reaches a court, a client or a regulator?
+6. **Reliable Legal AI.** How can AI output be checked before it reaches a court, a client or a regulator?
 
 ---
 
