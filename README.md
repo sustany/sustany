@@ -1,6 +1,6 @@
 # Christian Kameir
 
-**Internet architecture, digital identity, monetary protocols and reliable AI.**
+**Internet architecture, digital identity, protocols and authentic AI.**
 
 Christian Kameir writes about and works on how networks exchange value, human agency, identity and data ownership an control. He is the lead editor of the [Open Legal Intake Protocol (OLIP)](https://olip.ai/governance/), an open protocol which extends the Model Context Protocol (MCP) for AI-guided legal intake. He sits on the [OpenTravel Alliance Technical Advisory Board](https://opentravel.org/meet-the-team/) and co-chaired the Decentralized Identity Foundation's [Banking and Finance Special Interest Group](https://www.weboftrust.org/person/christian_kameir-3901) (2022–2023). Since 2018 he has published more than 100 essays on [Forbes](https://councils.forbes.com/profile/Christian-Kameir-Managing-Partner-Sustany-Capital/f7f64364-ffe2-4c7a-88d7-59bd01ade5d8), [HackerNoon](https://hackernoon.com/u/kameir) LinkedIn, and other publications about human agency, decentralized identity, money over IP, digital property and decentralized organizations. His first computer was an Atari 520 ST.
 
