@@ -82,8 +82,8 @@ Video titles and channels were checked on YouTube. Exact dates other than the Ca
 
 - **Sustany Capital**, Managing Partner. A venture fund investing in blockchain and decentralized software ([Cato](https://www.cato.org/events/central-bank-digital-currency), [OpenTravel](https://opentravel.org/staff/christian-kameir/)).
 - **Forbes Finance Council**, member and Council Post author, 2018–2022 ([Forbes Councils](https://councils.forbes.com/profile/Christian-Kameir-Managing-Partner-Sustany-Capital/f7f64364-ffe2-4c7a-88d7-59bd01ade5d8)).
-- **HackerNoon contributor**, winner of three 2021 Contributor of the Year awards (Internet, VC, Money), per his [HackerNoon profile](https://hackernoon.com/u/kameir).
-- **Earlier career**, per his [OpenTravel biography](https://opentravel.org/staff/christian-kameir/): helped merge two early European internet service providers, moved from Germany to California, founded a local-reviews company in 2004 and sold it in 2008, and wrote one of Europe's first law blogs. University of Münster law school graduate (same source).
+- **HackerNoon contributor**, winner of seven (7) Contributor of the Year awards [HackerNoon profile](https://hackernoon.com/u/kameir).
+- **Earlier career**, per his [OpenTravel biography](https://opentravel.org/staff/christian-kameir/): helped merge two early European internet service providers, moved from Germany to California, founded a local-reviews company in 2004 and sold it in 2008, and wrote Europe's first law blog (tkrecht.de). University of Münster law school graduate (same source), Master of Liguistics, University of Bielefeld (Germany).
 
 ---
 
