@@ -1,4 +1,4 @@
-# Christian Karl Kameir
+# Christian Kameir
 
 **Internet architecture, digital identity, protocols and authentic AI.**
 
