@@ -8,6 +8,8 @@ I founded Digital Crossings, the company behind [ESQ²](https://esq2.ai/), and e
 
 [See how the check works](https://github.com/olip-ai/olip/blob/main/packages/QUICKSTART.md) · [Walk through a request](https://olip.ai/try/)
 
+[How the systems handle a changed decision](docs/architecture.md) · Compare a lawyer inquiry with a certified letter.
+
 ## Two more questions you can test
 
 - **Can an ad change the order of lawyers?** [Check 1,152 fictional comparisons](https://github.com/sustany/esq-verification) from one ESQ² ordering component. The project includes the results and a way to catch a deliberately promoted listing.
