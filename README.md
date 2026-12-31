@@ -1,5 +1,13 @@
 # Christian Kameir
 
+**[Run Casebench v1.0 — free legal AI reliability test](https://sustany.github.io/casebench/)**
+
+Can your AI catch a quote that changes “may” to “must”? Try the sample or test your own model on 12 fictional cases. Each answer needs the right supporting line. Compare runs and share a scorecard.
+
+[View the source](https://github.com/sustany/casebench) · **Follow @sustany for new tests.**
+
+---
+
 I founded Digital Crossings, the company behind [ESQ²](https://esq2.ai/), and edit the [Open Legal Intake Protocol](https://olip.ai/governance/). I work on how software records a person’s decision and how we can check what happened next.
 
 ## What if the assistant changes the lawyer?
